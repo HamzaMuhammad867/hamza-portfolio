@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Jamil</title>
+<meta name="claude:search" content="A cinematic, dark and red personal portfolio website for a Dubai-based technical project manager and full-stack AI engineer. Visitors scroll through an animated hero with a giant wordmark, an orbiting skills universe, an interactive career clock and a 3D arc of project cards, then reach contact links. It resembles a film title sequence or a creative studio showreel.">
+<meta name="description" content="Hamza Jamil — Technical Project Manager (PMP®), Senior Full Stack Developer and AI Engineer in Dubai, UAE.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" width="0" height="0">
+  <filter id="wear" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="4" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -14 9.8" result="holes"/>
+    <feComposite in="SourceGraphic" in2="holes" operator="in" result="punched"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="w"/>
+    <feDisplacementMap in="punched" in2="w" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<header class="bar" id="bar">
+  <a class="mark" href="#top" aria-label="Back to top">HJ<i>.</i></a>
+  <nav>
+    <a href="#stack">Stack</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Work</a>
+    <a class="cta" href="#contact">Let's talk</a>
+  </nav>
+</header>
+
+<main>
+<!-- Scene 1 — the opening -->
+<section class="hero" id="top" aria-label="Introduction">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="dots" aria-hidden="true"></div>
+  <h1 class="word" data-depth="0.25"><span>HAMZA</span></h1>
+  <div class="me" data-depth="0.6"><img src="assets/hamza.webp" alt="Hamza Jamil in a black suit" width="882" height="1019"></div>
+  <svg class="wires" id="wires" aria-hidden="true"></svg>
+  <ul class="chips" data-depth="0.9">
+    <li data-x="14" data-y="34" data-tx="38" data-ty="44">PMP® certified</li>
+    <li data-x="10" data-y="58" data-tx="36" data-ty="62">7+ years</li>
+    <li data-x="78" data-y="30" data-tx="60" data-ty="40">Agentic AI &amp; MCP</li>
+    <li data-x="82" data-y="54" data-tx="63" data-ty="60">40+ projects</li>
+    <li data-x="76" data-y="76" data-tx="61" data-ty="80">Dubai, UAE</li>
+  </ul>
+  <div class="lower">
+    <p class="role">Technical Project Manager <b>·</b> Full Stack <b>·</b> AI Engineer</p>
+    <p class="hi">Welcome to my work</p>
+  </div>
+  <a class="cue" href="#stack" aria-label="Scroll to the stack">Scroll</a>
+</section>
+
+<!-- Scene 2 — the stack universe -->
+<section class="uni" id="stack" aria-label="Skills and tools">
+  <div class="stage">
+    <canvas class="ribbon" id="ribbon" aria-hidden="true"></canvas>
+    <div class="core" aria-hidden="true"><span></span></div>
+    <header class="uni-head">
+      <h2>The stack I ship with</h2>
+      <p>Seven years of turning business problems into production software: AI agents, SaaS platforms, cloud and the IT that keeps a company running.</p>
+    </header>
+    <ul class="cards" id="cards"></ul>
+  </div>
+</section>
+
+<!-- Scene 3 — the journey -->
+<section class="time" id="journey" aria-label="Career timeline">
+  <div class="room" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="time-in">
+    <div class="time-copy">
+      <h2>A journey through time</h2>
+      <p class="hint">Move across the timeline — the clock follows you.</p>
+      <article class="yr" id="yr" aria-live="polite"></article>
+    </div>
+    <svg class="clock" id="clock" viewBox="-220 -220 440 440" aria-hidden="true"></svg>
+  </div>
+  <div class="rail" id="rail" role="tablist" aria-label="Choose a year"></div>
+</section>
+
+<!-- Scene 4 — the work -->
+<section class="work" id="work" aria-label="Projects">
+  <header class="work-head">
+    <h2>Selected work</h2>
+    <p>Products I led or built. Client code stays private; the stories don't. Tap a screen to open it.</p>
+  </header>
+  <div class="arena" id="arena">
+    <div class="floor" aria-hidden="true"></div>
+    <div class="arc" id="arc"></div>
+  </div>
+  <div class="nav-work">
+    <button type="button" id="prev" aria-label="Previous project">←</button>
+    <button type="button" id="next" aria-label="Next project">→</button>
+  </div>
+</section>
+
+<!-- Scene 5 — the finale -->
+<section class="fin" id="contact" aria-label="Contact">
+  <div class="fin-glow" aria-hidden="true"></div>
+  <img class="fin-me" src="assets/hamza.webp" alt="" aria-hidden="true">
+  <div class="fin-in">
+    <h2>Let's build<br><em>what's next.</em></h2>
+    <ul class="stats" id="stats"></ul>
+    <div class="links">
+      <a class="btn red" href="mailto:hamzamuhammad867@gmail.com">hamzamuhammad867@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/mhamza867" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/HamzaMuhammad867" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="avail">Based in Dubai · valid UAE visa · available immediately</p>
+  </div>
+  <footer>© 2026 Hamza Jamil. Designed and built from scratch — no templates.</footer>
+</section>
+</main>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-t">
+  <button type="button" class="x" id="sheet-x" aria-label="Close">×</button>
+  <div id="sheet-body"></div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
