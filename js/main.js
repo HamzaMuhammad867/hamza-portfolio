@@ -40,7 +40,7 @@ const ICON = {
 const svg = k => `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 
 const WORK = [
-  { n: 'Like Home', s: 'Property-management SaaS · live in Dubai', tag: 'Led delivery', icon: 'home',
+  { n: 'Like Home', s: 'Property-management SaaS · live in Dubai', tag: 'Led delivery', icon: 'home', photo: 'assets/work/likehome.webp',
     a: 'radial-gradient(circle at 30% 20%,#ff5a3c,#7a1210 55%,#240605)',
     who: 'Software Project Manager · Zainlee Technologies',
     p: ['Four modules on one Parse Server (Node.js Cloud Code) backend: Property Management and Finance web apps, plus Agents and Owners mobile apps on Google Play and the App Store.',
@@ -49,7 +49,7 @@ const WORK = [
         'Role-based access for admin, agent, operations and landlord users; deployed on Vercel.'],
     k: ['Parse Server', 'Node.js', 'React 18', 'Vite', 'Tailwind', 'Python OCR', 'Vercel'],
     note: 'Client product: the source code is private.' },
-  { n: 'NLP Chatbot Platform', s: 'Multi-channel AI chat + social autopilot', tag: 'AI · MCP', icon: 'chat',
+  { n: 'NLP Chatbot Platform', s: 'Multi-channel AI chat + social autopilot', tag: 'AI · MCP', icon: 'chat', photo: 'assets/work/chatbot.webp',
     a: 'radial-gradient(circle at 70% 25%,#ff7a59,#8c1a12 50%,#1d0605)',
     who: 'Delivered at Zainlee Technologies',
     p: ['AI chatbot SaaS for WhatsApp, Telegram, Instagram and Messenger on Node.js and Express.',
@@ -58,7 +58,7 @@ const WORK = [
         'Stripe subscriptions, Socket.io notifications, JWT / Passport auth on PostgreSQL / MySQL; React, TypeScript and Redux front end.'],
     k: ['MCP', 'OpenAI', 'Claude', 'Gemini', 'Node.js', 'Stripe', 'PostgreSQL', 'React'],
     note: 'Client product: the source code is private.' },
-  { n: 'Job Hunter AI', s: 'AI job-application SaaS · in progress', tag: 'Personal', icon: 'hunt',
+  { n: 'Job Hunter AI', s: 'AI job-application SaaS · in progress', tag: 'Personal', icon: 'hunt', photo: 'assets/work/jobhunter.webp',
     a: 'linear-gradient(135deg,#3b0b09,#b0271c 60%,#ff8a5c)',
     who: 'Personal project · in progress',
     p: ['Tailors resumes per job with LLMs and scores job-to-profile fit.',
@@ -67,7 +67,7 @@ const WORK = [
         'React, Vite and Tailwind front end; Docker and Nginx.'],
     k: ['LangChain', 'OpenAI', 'FastAPI', 'Celery', 'Redis', 'React', 'Docker'],
     note: 'Private while in development.' },
-  { n: 'GuestFlow', s: 'Hotel guest requests & room availability', tag: 'Open source', img: 'assets/guestflow.webp',
+  { n: 'GuestFlow', s: 'Hotel guest requests & room availability', tag: 'Open source', img: 'assets/guestflow.webp', photo: 'assets/work/guestflow.webp',
     a: '#f3f1ec',
     who: 'Personal project · 2026',
     p: ['Front-desk teams log guest requests and move them through a controlled workflow, with live room availability.',
@@ -76,7 +76,7 @@ const WORK = [
         'xUnit unit and integration tests, Playwright end-to-end, k6 load tests and GitHub Actions CI/CD.'],
     k: ['.NET 8', 'C#', 'React', 'TypeScript', 'SQL Server', 'Redis', 'Terraform', 'Azure'],
     link: 'https://github.com/HamzaMuhammad867/guestflow' },
-  { n: 'Enterprise IT', s: 'Strategy, infrastructure & security', tag: 'IT leadership', icon: 'server',
+  { n: 'Enterprise IT', s: 'Strategy, infrastructure & security', tag: 'IT leadership', icon: 'server', photo: 'assets/work/it.webp',
     a: 'radial-gradient(circle at 50% 110%,#ff5a3c,#5e0e0b 50%,#160504)',
     who: 'Zainlee Technologies · Feb 2024 – present',
     p: ['IT roadmap with business cases and ROI; Zoho CRM, Books, Campaigns and Desk across sales, finance and service.',
@@ -85,7 +85,7 @@ const WORK = [
         'Helpdesk and SLAs, IT budget (CapEx / OpEx), vendors, ISP contracts and the asset register.'],
     k: ['Zoho', 'Microsoft 365', 'Networks', 'Sophos', 'DR / BCP', 'ITSM'],
     note: 'Internal company work.' },
-  { n: '40+ client platforms', s: 'Web delivery for UAE & international clients', tag: '2019 – 2023', icon: 'web',
+  { n: '40+ client platforms', s: 'Web delivery for UAE & international clients', tag: '2019 – 2023', icon: 'web', photo: 'assets/work/clients.webp',
     a: 'linear-gradient(160deg,#ff6a4a,#9c1c15 45%,#200605)',
     who: 'Solutions Player & Teresol',
     p: ['Led web teams and client implementations for international platforms, delivering 25% faster.',
@@ -282,7 +282,7 @@ drawClock();
 /* ---------- Scene 4: the work ---------- */
 const arena = $('#arena'), arc = $('#arc');
 arc.innerHTML = WORK.map((w, i) => `<button type="button" class="proj" data-i="${i}" style="--d:${-i * 0.7}s" aria-label="Open ${esc(w.n)}">
-  <span class="in"><span class="art" style="--a:${w.a}">${w.img ? `<img src="${w.img}" alt="" loading="lazy">` : svg(w.icon)}<span class="tag">${esc(w.tag)}</span></span>
+  <span class="in"><span class="art" style="--a:${w.a}">${w.photo || w.img ? `<img src="${w.photo || w.img}" alt="" loading="lazy">` : svg(w.icon)}<span class="tag">${esc(w.tag)}</span></span>
   <span class="tx"><b>${esc(w.n)}</b><span>${esc(w.s)}</span></span></span></button>`).join('');
 const projs = [...arc.children];
 let wmat = still ? 1 : 0, wT0 = 0, wOn = false, wx = 0, wy = 0, twx = 0, twy = 0;
@@ -299,15 +299,16 @@ function layoutWork(t) {
   if (flat()) return;
   if (wT0) wmat = still ? 1 : clamp((t - wT0) / 1400, 0, 1);
   const e = back(wmat);
-  const W = arena.clientWidth, A = 48 * Math.PI / 180;
-  const R = Math.min(W * 0.39, 600) / Math.sin(A);
+  const W = arena.clientWidth, A = 48 * Math.PI / 180, cw = projs[0].offsetWidth;
+  const R = cw * 1.1 / (2 * Math.sin(A / 5));
+  const fit = Math.min(1, (W / 2 - 16) / (R * Math.sin(A) + cw * 0.4));
   projs.forEach((p, i) => {
     const a = (-1 + 2 * i / (projs.length - 1)) * A;
     const x = R * Math.sin(a), z = R * (1 - Math.cos(a)) * 0.45, y = -40 + 60 * (1 - Math.cos(a)) + (1 - e) * 200;
     p.style.transform = `translate3d(${x}px,${y}px,${z - 200}px) rotateY(${-a * 180 / Math.PI}deg) scale(${0.8 + 0.2 * e})`;
   });
   wx += (twx - wx) * 0.06; wy += (twy - wy) * 0.06;
-  arc.style.transform = `rotateY(${wx * 10}deg) rotateX(${-wy * 5}deg) translateZ(${-60 + wy * 40}px)`;
+  arc.style.transform = `scale(${fit}) rotateY(${wx * 10}deg) rotateX(${-wy * 5}deg) translateZ(${-60 + wy * 40}px)`;
 }
 const step = d => { const w = projs[0].offsetWidth + 14; arc.scrollBy({ left: d * w, behavior: still ? 'auto' : 'smooth' }); };
 $('#prev').addEventListener('click', () => step(-1));
@@ -317,7 +318,7 @@ arc.addEventListener('keydown', e => { if (flat() && /Arrow(Left|Right)/.test(e.
 const sheet = $('#sheet'), sbody = $('#sheet-body');
 function openSheet(i) {
   const w = WORK[i];
-  sbody.innerHTML = `<div class="art" style="--a:${w.a}">${w.img ? `<img src="${w.img}" alt="${esc(w.n)} screenshot">` : svg(w.icon)}</div>
+  sbody.innerHTML = `<div class="art" style="--a:${w.a}">${w.img ? `<img src="${w.img}" alt="${esc(w.n)} screenshot">` : w.photo ? `<img src="${w.photo}" alt="">` : svg(w.icon)}</div>
     <div class="bd"><h3 id="sheet-t">${esc(w.n)}</h3><p class="who">${esc(w.who)}</p>
     <ul>${w.p.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
     <ul class="pills">${w.k.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
