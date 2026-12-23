@@ -26,8 +26,8 @@ const YEARS = [
     p: ['Built front ends for data-heavy enterprise systems on Node.js / Express REST APIs.', 'Refactored legacy code: 40% better speed and maintainability.'] },
   { y: '2024', t: 'Software Project Manager', w: 'Zainlee Technologies, Dubai · Feb 2024 – present',
     p: ['Delivered 6+ enterprise projects ahead of schedule and 20% under budget.', 'Cut rollout timelines by 30%; lifted platform adoption by 40%.', 'Shipped AI agent, LLM and automation products into production.'] },
-  { y: '2026', t: 'PMP® certified · building in public', w: 'Project Management Institute · Oct 2026',
-    p: ['Earned the Project Management Professional (PMP)® certification.', 'Shipped GuestFlow: .NET 8, React, Redis and Terraform on Azure.', 'Building Job Hunter AI with LangChain and FastAPI.'] },
+  { y: '2026', t: 'PMP® certified · building in public', w: 'Project Management Institute · Oct 2026 – Oct 2029',
+    p: ['Earned the Project Management Professional (PMP)® certification, verifiable on Credly.', 'Shipped GuestFlow: .NET 8, React, Redis and Terraform on Azure.', 'Building Job Hunter AI with LangChain and FastAPI.'] },
 ];
 
 const ICON = {

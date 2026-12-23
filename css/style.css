@@ -69,6 +69,23 @@ body:not(.go) .lower{opacity:0;transform:translateY(20px)}
   .cue{display:none}
 }
 
+/* Credential band */
+.name{margin:0 0 8px;font:600 clamp(14px,1.6vw,18px)/1.2 Inter,sans-serif;letter-spacing:.02em}
+.name span{color:#fff;background:var(--red);padding:3px 9px;border-radius:6px;margin-left:4px;box-shadow:0 0 18px rgba(227,38,44,.5)}
+.cred{position:relative;padding:clamp(48px,8vh,84px) clamp(16px,5vw,64px);background:linear-gradient(90deg,#140605,#2a0907 50%,#140605);border-block:1px solid rgba(227,38,44,.45);overflow:hidden}
+.cred::before{content:"";position:absolute;inset:0;background:radial-gradient(40% 120% at 12% 50%,rgba(227,38,44,.35),transparent 70%)}
+.cred-in{position:relative;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(20px,4vw,48px);align-items:center}
+.seal{position:relative;width:clamp(120px,14vw,170px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#3a0d0a,#160605 70%);border:2px solid var(--red);box-shadow:0 0 50px rgba(227,38,44,.45),inset 0 0 30px rgba(227,38,44,.35)}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 30s linear infinite}
+.seal text{font:500 11.5px Mono,monospace;fill:#f1c9bd;letter-spacing:.06em}
+.seal b{font:400 clamp(34px,4vw,48px)/1 Anton,sans-serif;color:#fff}
+.seal sup,.cred h2 sup{font-size:.45em;vertical-align:super}
+.cred h2{font-size:clamp(30px,4vw,54px);margin-bottom:10px}
+.cred-tx p{margin:0;color:#e8d6cf}
+.cred-tx .sub{color:var(--dim);font-size:14px;margin-top:6px}
+.avail a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+@media(max-width:800px){.cred-in{grid-template-columns:minmax(0,1fr);justify-items:start}}
+
 /* Scene 2 — the stack universe */
 .uni{position:relative;height:200svh;background:linear-gradient(var(--bg),#0b0404 30%,#0b0404 70%,var(--bg))}
 .stage{position:sticky;top:0;height:100svh;overflow:hidden}
